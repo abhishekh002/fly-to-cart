@@ -63,11 +63,9 @@ If you're using the backend-connected version, update `API_BASE` at the top of t
 ## Screenshots
 
 ### Checkout form
-![alt text](image-1.png)
 ![Checkout form](screenshots/checkout-form.png)
 
 ### Payment success state
-![alt text](image.png)
 ![Payment success](screenshots/payment-success.png)
 
 ## How the animation works
