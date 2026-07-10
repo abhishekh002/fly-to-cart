@@ -60,6 +60,16 @@ This repo also includes a demo checkout UI that shows a card payment form and a 
 
 If you're using the backend-connected version, update `API_BASE` at the top of the file if your backend isn't on `localhost:8080`, and make sure the backend is running before you load the page — it fetches the product list on mount.
 
+## Screenshots
+
+### Checkout form
+
+![Checkout form](screenshots/checkout-form.png)
+
+### Payment success state
+
+![Payment success](screenshots/payment-success.png)
+
 ## How the animation works
 
 No animation library required — it uses the browser's native Web Animations API (`element.animate()`). On "Add", the clicked product's icon is cloned into a fixed-position element and animated along an arced path (midpoint keyframe lifted upward, with rotation and scale-down) from the product card to the cart icon. When the animation finishes, the cart bumps and the count updates.
