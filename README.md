@@ -56,6 +56,8 @@ Drop `FlyToCart.jsx` (or the standalone variant) into any React + Tailwind proje
 npm install lucide-react
 ```
 
+This repo also includes a demo checkout UI that shows a card payment form and a success confirmation state. The checkout visuals are for demo purposes only; no real payment is processed.
+
 If you're using the backend-connected version, update `API_BASE` at the top of the file if your backend isn't on `localhost:8080`, and make sure the backend is running before you load the page — it fetches the product list on mount.
 
 ## How the animation works
